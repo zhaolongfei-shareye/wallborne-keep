@@ -7,7 +7,7 @@ direction at a time: the front is auto-cut, the other three sides are already lo
 The whole game is about **shifting your facing** before the wall gives out —
 shift direction, shift perspective, shift which of your three lives you are willing to spend.
 
-**Play in browser:** https://zlf.itch.io/wallborne-keep *(填这里)*
+**Play in browser:** https://zhaolongfei-shareye.itch.io/wallborne-keep
 **Live demo (same build):** https://agentsbin.cn/2767772ac6/
 
 ## Run it locally
