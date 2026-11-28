@@ -1,0 +1,22 @@
+BGM credits / 音乐署名
+
+title.m4a
+"Liyan" by elerya
+Source: https://opengameart.org/content/liyan
+License: Creative Commons Attribution 3.0
+https://creativecommons.org/licenses/by/3.0/
+Converted from MP3 to AAC 64 kbps; no musical edits.
+
+b1.m4a
+"Asianoriental2" by Tozan
+Source: https://opengameart.org/content/asianoriental2
+License: CC0 1.0 / public domain dedication
+https://creativecommons.org/publicdomain/zero/1.0/
+Converted from OGG Vorbis to AAC 64 kbps; no musical edits.
+
+b2.m4a
+"Sunrise in the Dynasty" by Yottabyte1024
+Source: https://opengameart.org/content/sunrise-in-the-dynasty
+License: Creative Commons Attribution 3.0 (selected from dual CC-BY / CC-BY-SA listing)
+https://creativecommons.org/licenses/by/3.0/
+Converted from MP3 to AAC 64 kbps; no musical edits.
